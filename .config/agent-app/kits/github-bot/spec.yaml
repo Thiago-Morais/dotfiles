@@ -1,0 +1,4 @@
+schemaVersion: "2"
+kind: mixin
+name: github-bot
+description: Git over HTTPS through the sbx GitHub token proxy

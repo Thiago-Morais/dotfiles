@@ -47,6 +47,7 @@
 !.config/qt5ct
 !.config/qt6ct
 !.config/xsettingsd
+!.config/agent-app
 
 # Allow specific files
 !.gtkrc-2.0
