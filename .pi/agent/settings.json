@@ -1,0 +1,13 @@
+{
+  "lastChangelogVersion": "1.7.0",
+  "editorPaddingX": 0,
+  "terminal": {
+    "showTerminalProgress": true
+  },
+  "enableInstallTelemetry": false,
+  "defaultProvider": "anthropic",
+  "defaultModel": "claude-opus-4-8",
+  "packages": [
+    "npm:pi-web-search"
+  ]
+}
