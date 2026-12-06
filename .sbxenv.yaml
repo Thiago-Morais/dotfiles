@@ -24,8 +24,8 @@ kits:
 #     - ./.config/agent-app/kits/github-bot
 
 additionalWorkspaces:
-    - path: ./.pi/agent
-      target: /home/agent/.pi/agent
+    - { path: ./.pi/agent, target: /home/agent/.pi/agent }
+    - { path: ./.config/rpiv-todo, target: /home/agent/.config/rpiv-todo }
 
 env:
     GIT_AUTHOR_NAME: ${{ env.args.bot_name }}[bot]
