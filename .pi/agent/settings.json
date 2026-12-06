@@ -1,13 +1,75 @@
 {
-  "lastChangelogVersion": "1.7.0",
   "editorPaddingX": 0,
   "terminal": {
     "showTerminalProgress": true
   },
   "enableInstallTelemetry": false,
   "defaultProvider": "anthropic",
-  "defaultModel": "claude-opus-4-8",
   "packages": [
-    "npm:pi-web-search"
-  ]
+    "npm:@juicesharp/rpiv-todo@2.16.0",
+    "npm:@ogulcancelik/pi-session-recall@1.0.8",
+    "npm:cc-safety-net@2.9.0",
+    "npm:context-mode@2.2.4",
+    "npm:pi-atelier@0.22.0",
+    "npm:pi-subagents@0.89.1",
+    "npm:pi-web-access@0.48.0"
+  ],
+  "compaction": {
+    "keepRecentTokens": 5000
+  },
+  "subagents": {
+    "modelScope": {
+      "enforce": true,
+      "allow": [
+        "anthropic/claude-haiku-*",
+        "anthropic/claude-sonnet-*",
+        "anthropic/claude-opus-*"
+      ]
+    },
+    "agentOverridesByProvider": {
+      "anthropic": {
+        "scout": {
+          "model": "anthropic/claude-haiku-5-5",
+          "thinking": "medium"
+        },
+        "worker": {
+          "model": "anthropic/claude-sonnet-5-5",
+          "thinking": "medium"
+        },
+        "delegate": {
+          "model": "anthropic/claude-sonnet-5-5",
+          "thinking": "medium"
+        },
+        "isolated-worker": {
+          "model": "anthropic/claude-sonnet-5-5",
+          "thinking": "medium"
+        },
+        "researcher": {
+          "model": "anthropic/claude-sonnet-5-5",
+          "thinking": "medium"
+        },
+        "isolated-researcher": {
+          "model": "anthropic/claude-sonnet-5-5",
+          "thinking": "medium"
+        },
+        "reviewer": {
+          "model": "anthropic/claude-sonnet-5-5",
+          "thinking": "high"
+        },
+        "evidence-auditor": {
+          "model": "anthropic/claude-sonnet-5-5",
+          "thinking": "high"
+        },
+        "oracle": {
+          "model": "inherit"
+        }
+      }
+    }
+  },
+  "lastChangelogVersion": "1.8.0",
+  "extensionChangelogVersions": {
+    "{\"source\":\"npm:pi-atelier@0.22.0\",\"scope\":\"user\"}": "0.22.0",
+    "{\"source\":\"npm:pi-subagents@0.89.1\",\"scope\":\"user\"}": "0.89.1",
+    "{\"source\":\"npm:pi-web-access@0.48.0\",\"scope\":\"user\"}": "0.48.0"
+  }
 }

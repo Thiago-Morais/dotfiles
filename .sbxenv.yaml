@@ -1,0 +1,40 @@
+# User defaults for every `sbx env run` started without a path: the current directory becomes the workspace.
+# Installed as ~/.sbxenv.yaml, so relative paths below resolve from ~.
+# A project's own sbxenv.yaml is merged on top of this; passing a path to `sbx env` skips this file.
+# https://docs.docker.com/ai/sandboxes/configuration/environment-files/
+# No `name:` here: the user file can't set it. Default is <agent>-<directory name>; use --name when two directories share a name.
+schemaVersion: "1"
+agent: pi
+workspace: ${{ env.projectDir }}
+
+args:
+    # editor:
+    #     default: nvim
+    #     enum: [micro, nano, nvim]
+    bot_name:
+        default: thiago-agent
+    # GitHub user ID of thiago-agent[bot]: curl -s 'https://api.github.com/users/thiago-agent%5Bbot%5D' | jq .id
+    bot_id:
+        default: "357941867"
+
+kits:
+    - docker.io/sbx/pi-kit:latest
+    - ./.config/sbx/kits/pi-addons
+    - ./.config/sbx/kits/editors/nvim
+#     - ./.config/agent-app/kits/github-bot
+
+additionalWorkspaces:
+    - path: ./.pi/agent
+      target: /home/agent/.pi/agent
+
+env:
+    GIT_AUTHOR_NAME: ${{ env.args.bot_name }}[bot]
+    GIT_AUTHOR_EMAIL: ${{ env.args.bot_id }}+${{ env.args.bot_name }}[bot]@users.noreply.github.com
+    GIT_COMMITTER_NAME: ${{ env.args.bot_name }}[bot]
+    GIT_COMMITTER_EMAIL: ${{ env.args.bot_id }}+${{ env.args.bot_name }}[bot]@users.noreply.github.com
+    PI_CACHE_RETENTION: long
+
+lifecycle:
+    postCreate:
+        - name: Copy host time zone
+          command: sbx exec -u root "$SBX_SANDBOX_NAME" ln -sf "$(readlink -f /etc/localtime)" /etc/localtime

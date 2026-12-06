@@ -1,0 +1,2 @@
+- No line length limit: don't hard-wrap lines.
+- When consecutive lines must render as separate lines, end each line with two spaces (`  `), the Markdown hard line break, including the last one.

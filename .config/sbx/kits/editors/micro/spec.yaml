@@ -1,0 +1,22 @@
+# micro as the editor for pi's Ctrl+G (external editor). Selected in sbxenv.yaml with the `editor` arg.
+schemaVersion: "2"
+kind: mixin
+name: micro
+description: micro as the sandbox's default editor
+
+permissions:
+    network:
+        allow:
+            - archive.ubuntu.com
+            - security.ubuntu.com
+
+# Pi's Ctrl+G uses VISUAL, then EDITOR, then falls back to nano.
+environment:
+    variables:
+        EDITOR: micro
+        VISUAL: micro
+
+setup:
+    install:
+        - description: Install micro
+          command: apt-get update && apt-get install -y --no-install-recommends micro

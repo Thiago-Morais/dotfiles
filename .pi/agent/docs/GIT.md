@@ -1,0 +1,6 @@
+- Conventional commits; no `chore`.
+- Design commits from the final content, one scope each. An "and" in a subject usually means two scopes.
+- Each topic branch holds one topic; keep unrelated changes in separate commits.
+- Always ask before rewriting history.
+- Never commit to or merge into the default branch. Ask before pushing.
+- Ask before deleting any branch, local or remote.

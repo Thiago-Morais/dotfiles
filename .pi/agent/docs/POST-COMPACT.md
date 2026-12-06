@@ -1,0 +1,4 @@
+- Docs read before the compaction are no longer in context; the summary only lists them. Don't act as if you still know their contents.
+- Re-read [PREFERENCES.md](PREFERENCES.md) now: it applies to every reply.
+- Read [ENVIRONMENT.md](ENVIRONMENT.md) now.
+- Re-read any other doc only when its trigger in an `AGENTS.md` applies again, even if the summary says you read it.

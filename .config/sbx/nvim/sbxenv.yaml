@@ -1,0 +1,25 @@
+schemaVersion: "1"
+name: nvim
+agent: docker.io/sbx/pi-kit:latest
+workspace: /home/thiago/.config/nvim-agent
+
+kits:
+    - ./nvim-tools
+
+additionalWorkspaces:
+    - path: /home/thiago/.git/modules/.config/nvim
+      readOnly: true
+    - path: /home/thiago/.git/modules/.config/nvim/objects
+    # Allow work on branches starting with `agent`
+    # https://git-scm.com/docs/gitrepository-layout#Documentation/gitrepository-layout.txt-refsheadsname
+    - path: /home/thiago/.git/modules/.config/nvim/refs/heads/agent
+    # https://git-scm.com/docs/gitrepository-layout#Documentation/gitrepository-layout.txt-logsrefsheadsname
+    - path: /home/thiago/.git/modules/.config/nvim/logs/refs/heads/agent
+    # Allow work on the `nvim-agent` branch
+    - path: /home/thiago/.git/modules/.config/nvim/worktrees/nvim-agent
+
+env:
+    GIT_AUTHOR_NAME: Pi Agent
+    GIT_AUTHOR_EMAIL: pi-agent@localhost
+    GIT_COMMITTER_NAME: Pi Agent
+    GIT_COMMITTER_EMAIL: pi-agent@localhost

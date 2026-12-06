@@ -1,0 +1,44 @@
+# Mixin on top of docker.io/sbx/pi-kit. v2 because the pi kit is v2 and v3 can't be combined with it.
+# https://docs.docker.com/ai/sandboxes/customize/kits-v2/
+schemaVersion: "2"
+kind: mixin
+name: pi-addons
+description: Network access for pi-web-access, `npx skills` and the Pi package catalog, on top of the pi kit
+requires:
+    agent: pi
+
+permissions:
+    network:
+        allow:
+            # pi-web-access providers, see ~/.pi/agent/web-search.json
+            - mcp.exa.ai
+            - html.duckduckgo.com
+            - api.keenable.ai
+            - r.jina.ai
+            # forum research
+            - reddit.com
+            - www.reddit.com
+            - old.reddit.com
+            - stackoverflow.com
+            - stackexchange.com
+            - "*.stackexchange.com"
+            # npx skills
+            - github.com
+            - api.github.com
+            - "*.githubusercontent.com"
+            - skills.sh
+            - www.skills.sh
+            # Pi package catalog
+            - pi.dev
+            # Claude docs and help centre (code.claude.com, support.claude.com), for research on agent costs
+            - claude.com
+            - "*.claude.com"
+
+setup:
+    install:
+        - description: Node 24, which Context Mode needs
+          user: "0"
+          command: curl -fsSL https://nodejs.org/dist/v24.23.0/node-v24.23.0-linux-x64.tar.xz | tar -xJ -C /usr/local --strip-components=1
+        # - description: Hide the rpiv-todo overlay
+        #   user: "1000"
+        #   command: mkdir -p /home/agent/.config/rpiv-todo && echo '{"maxWidgetLines":0}' > /home/agent/.config/rpiv-todo/config.json

@@ -1,0 +1,2 @@
+- ADRs stand on their own: link only to other ADRs or to external sources, never to other local files. Local files change or go away, and the links rot.
+- An ADR's Decision section holds only choices the user approved. Suggestions from other agents or reviews go to the user before they enter an ADR.

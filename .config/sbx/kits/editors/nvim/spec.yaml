@@ -1,0 +1,29 @@
+# Neovim as the editor for pi's Ctrl+G (external editor). Selected in sbxenv.yaml with the `editor` arg.
+schemaVersion: "2"
+kind: mixin
+name: nvim
+description: Neovim as the sandbox's default editor
+args:
+    nvim_version:
+        default: stable
+
+permissions:
+    network:
+        allow:
+            - github.com
+            - "*.githubusercontent.com"
+
+# Pi's Ctrl+G uses VISUAL, then EDITOR, then falls back to nano.
+environment:
+    variables:
+        EDITOR: nvim
+        VISUAL: nvim
+
+setup:
+    install:
+        # The release tarball, because apt's Neovim lags behind
+        - description: Install Neovim
+          command: |
+              set -eu
+              curl -fsSL "https://github.com/neovim/neovim/releases/download/${{ kit.args.nvim_version }}/nvim-linux-x86_64.tar.gz" | tar -xz -C /opt
+              ln -sf /opt/nvim-linux-x86_64/bin/nvim /usr/local/bin/nvim

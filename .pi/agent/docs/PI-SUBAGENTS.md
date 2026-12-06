@@ -1,0 +1,6 @@
+- If there is an installed subagent extension, use that. Otherwise, follow [PI-NATIVE-SUBAGENTS.md](PI-NATIVE-SUBAGENTS.md).
+- If there is a subagents extension, follow [PI-SUBAGENTS-EXTENSION.md](PI-SUBAGENTS-EXTENSION.md).
+- Only one agent writes to a working tree at a time. Decisions and fact-checking stay with you.
+- Run several subagents at the same time when their tasks are independent.
+- Give web research to an agent whose tools include web search.
+- Don't tell a subagent to skip a check it can run (build, tests, a container). Tell it how to run it.
