@@ -6,6 +6,10 @@
 linemode       = "size"
 show_hidden    = true
 
+[preview]
+max_width  = 65535
+max_height = 65535
+
 [opener]
 app_image = [
 	{ run = '%s', orphan = true, desc = "Run AppImage", for = "unix"},
