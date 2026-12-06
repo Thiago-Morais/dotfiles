@@ -1,6 +1,6 @@
 {
   "nerdFont": true,
-  "showFooter": true,
+  "showFooter": false,
   "completionNotifications": true,
   "preset": "editorial",
   "density": "comfortable",
