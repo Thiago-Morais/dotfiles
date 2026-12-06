@@ -46,7 +46,7 @@
 ## Docs and files
 
 - Approved doc or ADR change: edit in the same turn. Agent docs other than this file and the continuity file need approval first.
-- Agent docs stay general: no narrow rules; specific rules rot.
+- Agent docs stay general: no narrow rules; specific rules rot. No examples in agent doc rules.
 - Project conventions are ADR material, not agent docs.
 - One shared doc for people and agents over agent-only copies, even if it costs context: copies drift apart.
 - Never edit imported skills (installed from a registry or package); edits block updates. Never put project settings in the user's global config.
