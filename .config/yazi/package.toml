@@ -23,5 +23,10 @@ use = "uhs-robert/sshfs"
 rev = "2113cf6"
 hash = "5f540c20805d1a73eea68c12e410d890"
 
+[[plugin.deps]]
+use = "KKV9/compress"
+rev = "80e5268"
+hash = "868db729374b97871bc30b96d0e9061f"
+
 [flavor]
 deps = []
