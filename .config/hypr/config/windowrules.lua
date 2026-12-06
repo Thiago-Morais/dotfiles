@@ -98,9 +98,7 @@ function M.set_base_opacity()
 	hl.window_rule({ opacity = 0.92, match = { class = "^(thunar|nemo)$" } })
 end
 
-function M.general_window_rules()
-	hl.window_rule({ match = { class = ".*" }, center = true })
-end
+function M.general_window_rules() end
 
 function M.decorations()
 	M.video_player()
@@ -108,6 +106,7 @@ function M.decorations()
 	M.specific_applications()
 	M.floatin_windows()
 	M.fullscreen_windows()
+	M.image_previews()
 end
 
 function M.video_player()
@@ -129,7 +128,6 @@ function M.specific_applications()
 	hl.window_rule({ match = { title = "^(termfloat)$" }, rounding = 5 })
 	hl.window_rule({ match = { title = ("^(%s)$"):format(PICTURE_IN_PICTURE) }, no_dim = 1, opaque = 1, float = 1, pin = 1, size = { "800", "450" } })
 	hl.window_rule({ match = { class = "^(com.github.wwmm.easyeffects)" }, maximize = 1 })
-	hl.window_rule({ match = { class = "ueberzugpp_.*" }, no_dim = 1, opaque = 1, float = 1, no_anim = 1 })
 	hl.window_rule({ match = { class = "^(mpv|vlc)$" }, no_dim = 1, opaque = 1, pin = 1 })
 	hl.window_rule({ match = { title = "^(cava)$" }, no_dim = 1, opaque = 1 })
 	hl.window_rule({ match = { title = ".*(cbonsai|screensaver|gitlogue).*" }, no_dim = 1, opaque = 1 })
@@ -151,7 +149,23 @@ end
 function M.fullscreen_windows()
 	hl.window_rule({ match = { fullscreen = 1 }, border_size = 0, no_dim = 1, opaque = 1 })
 end
-
+function M.image_previews()
+	hl.window_rule({
+		match = { class = "^ueberzugpp_.*" },
+		float = 1,
+		center = false,
+		no_focus = true,
+		no_anim = true,
+		no_dim = true,
+		opaque = true,
+		border_size = 0,
+		rounding = 0,
+		no_shadow = true,
+		no_blur = true,
+		no_glow = true,
+		animation = "fade 100%",
+	})
+end
 function M.bind_windows_to_workspace()
 	hl.window_rule({ workspace = 2, match = { class = ("(%s|obsidian|md.Obsidian|md.obsidian.Obsidian|github-desktop-plus|desktop-plus)"):format(Note_taker) } })
 	hl.window_rule({ workspace = 3, match = { class = ("^(%s|nvim|code)$"):format(Code_editor) } })
