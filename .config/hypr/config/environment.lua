@@ -56,6 +56,7 @@ local function program_specific_env()
 	hl.env("LESS", " -R")
 	hl.env("PACCACHE_ARGS", "'-rk0'")
 	hl.env("EDITOR", "nvim")
+	hl.env("DOTNET_CLI_TELEMETRY_OPTOUT", "1")
 end
 
 local function force_input_method_editor(ime)
