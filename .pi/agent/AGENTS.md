@@ -13,7 +13,7 @@ Stop and ask in chat before:
 
 ## Local preferences
 
-[PREFERENCES.md](/home/agent/.pi/agent/docs/PREFERENCES.md) holds the user's general preferences. Read it before starting.  
+[PREFERENCES.md](docs/PREFERENCES.md) holds the user's general preferences. Read it before starting.  
 When you notice a lasting general preference of the user's that isn't written yet, add it there without asking. This matters most for preferences about how you behave.  
 You may edit this file freely and without asking.  
 
@@ -21,8 +21,8 @@ You may edit this file freely and without asking.
 
 Follow this section only if you are the main agent. Skip it if you are a child subagent, or if `echo "$PI_SUBAGENT_CHILD"` prints `1`.  
 
-- On the user's first message, read [STARTUP.md](/home/agent/.pi/agent/docs/STARTUP.md).
-- If the repo's agent docs have a continuity file (usually gitignored), it passes state between agents. Before stopping, rewrite it following [CONTINUITY-FORMAT.md](/home/agent/.pi/agent/docs/CONTINUITY-FORMAT.md).
+- On the user's first message, read [STARTUP.md](docs/STARTUP.md).
+- If the repo's agent docs have a continuity file (usually gitignored), it passes state between agents. Before stopping, rewrite it following [CONTINUITY-FORMAT.md](docs/CONTINUITY-FORMAT.md).
 
 ## Every task
 
@@ -42,11 +42,11 @@ Follow this section only if you are the main agent. Skip it if you are a child s
 
 ## Docs
 
-- [ENVIRONMENT.md](/home/agent/.pi/agent/docs/ENVIRONMENT.md): before anything that depends on where the agent runs
-- [ADR.md](/home/agent/.pi/agent/docs/ADR.md): before writing or editing an ADR, in repos that have ADRs
-- [AGENT-DOCS.md](/home/agent/.pi/agent/docs/AGENT-DOCS.md): before working with agent docs, global or the repo's
-- [GIT.md](/home/agent/.pi/agent/docs/GIT.md): before anything involving git
-- [MARKDOWN.md](/home/agent/.pi/agent/docs/MARKDOWN.md): before editing any Markdown file
-- [POST-COMPACT.md](/home/agent/.pi/agent/docs/POST-COMPACT.md): right after the conversation was compacted
-- [PI-SUBAGENTS.md](/home/agent/.pi/agent/docs/PI-SUBAGENTS.md): before delegating to a subagent
-- [SANDBOX-GIT.md](/home/agent/.pi/agent/docs/SANDBOX-GIT.md): before anything involving git inside the sandbox
+- [ENVIRONMENT.md](docs/ENVIRONMENT.md): before anything that depends on where the agent runs
+- [ADR.md](docs/ADR.md): before writing or editing an ADR, in repos that have ADRs
+- [AGENT-DOCS.md](docs/AGENT-DOCS.md): before working with agent docs, global or the repo's
+- [GIT.md](docs/GIT.md): before anything involving git
+- [MARKDOWN.md](docs/MARKDOWN.md): before editing any Markdown file
+- [POST-COMPACT.md](docs/POST-COMPACT.md): right after the conversation was compacted
+- [PI-SUBAGENTS.md](docs/PI-SUBAGENTS.md): before delegating to a subagent
+- [SANDBOX-GIT.md](docs/SANDBOX-GIT.md): before anything involving git inside the sandbox
