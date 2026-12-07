@@ -1,8 +1,8 @@
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
-import type { ExtensionAPI, ExtensionContext } from "@earendil-works/pi-coding-agent";
+import { CONFIG_DIR_NAME, getAgentDir, type ExtensionAPI, type ExtensionContext } from "@earendil-works/pi-coding-agent";
 
-const CONFIG_FILE = join(".pi", "context-limiter.json");
+const CONFIG_NAME = "context-limiter.json";
 const STATUS_KEY = "context-limiter";
 
 interface Config {
@@ -51,22 +51,35 @@ function validate(config: Config): string | null {
 	return null;
 }
 
-function loadConfig(ctx: ExtensionContext): Config {
+/** A missing file is no config; an unreadable or unparsable one is reported and skipped. */
+function readConfigFile(ctx: ExtensionContext, path: string): Partial<Config> {
 	let raw: string;
 	try {
-		raw = readFileSync(join(ctx.cwd, CONFIG_FILE), "utf8");
-	} catch {
-		return DEFAULTS;
-	}
-	let problem: string | null;
-	try {
-		const config: Config = { ...DEFAULTS, ...(JSON.parse(raw) as Partial<Config>) };
-		problem = validate(config);
-		if (!problem) return config;
+		raw = readFileSync(path, "utf8");
 	} catch (error) {
-		problem = (error as Error).message;
+		if ((error as NodeJS.ErrnoException).code !== "ENOENT" && ctx.hasUI)
+			ctx.ui.notify(`context-limiter: can't read ${path}, skipping it (${(error as Error).message})`, "error");
+		return {};
 	}
-	if (ctx.hasUI) ctx.ui.notify(`context-limiter: invalid ${CONFIG_FILE}, using defaults (${problem})`, "error");
+	try {
+		const parsed: unknown = JSON.parse(raw);
+		if (typeof parsed === "object" && parsed !== null && !Array.isArray(parsed)) return parsed as Partial<Config>;
+		throw new Error("expected a JSON object");
+	} catch (error) {
+		if (ctx.hasUI) ctx.ui.notify(`context-limiter: invalid ${path}, skipping it (${(error as Error).message})`, "error");
+		return {};
+	}
+}
+
+/** Defaults, then the global file in the agent dir, then the project's file; later keys win. One bad key discards both files. */
+function loadConfig(ctx: ExtensionContext): Config {
+	const globalPath = join(getAgentDir(), CONFIG_NAME);
+	const projectPath = join(ctx.cwd, CONFIG_DIR_NAME, CONFIG_NAME);
+	const config: Config = { ...DEFAULTS, ...readConfigFile(ctx, globalPath), ...readConfigFile(ctx, projectPath) };
+	const problem = validate(config);
+	if (!problem) return config;
+	if (ctx.hasUI)
+		ctx.ui.notify(`context-limiter: invalid merged config (${problem}), using defaults; check ${globalPath} and ${projectPath}`, "error");
 	return DEFAULTS;
 }
 
