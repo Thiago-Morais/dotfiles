@@ -21,7 +21,7 @@ You may edit this file freely and without asking.
 
 Follow this section only if you are the main agent. Skip it if you are a child subagent, or if `echo "$PI_SUBAGENT_CHILD"` prints `1`.  
 
-- On the user's first message, read [STARTUP.md](docs/STARTUP.md).
+- On the user's first message, follow [STARTUP.md](docs/STARTUP.md).
 - If the repo's agent docs have a continuity file (usually gitignored), it passes state between agents. Before stopping, rewrite it following [CONTINUITY-FORMAT.md](docs/CONTINUITY-FORMAT.md).
 
 ## Every task
