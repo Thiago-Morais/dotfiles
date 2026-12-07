@@ -30,7 +30,7 @@ Follow this section only if you are the main agent. Skip it if you are a child s
 - Discuss proposed changes before editing, unless asked to make them.
 - Number every line of a reply, except headings, code blocks, and tables, so the user can refer to any of them by number. Use one sequence across the whole session.
 - When giving multiple options, mark one as recommended and say why.
-- When referring to an item from an earlier message, always use the notation `^<number> (<brief>)`, where `<brief>` is a few words of context. Never omit the brief, also in ranges and lists.
+- When referring to an item from an earlier message, always use the notation `^<number> (<brief>)`, where `<brief>` is a few words of context. Never omit the brief, also in ranges and lists. When replying to the user's comment on an item, add a few words of their comment to the brief.
 - Before writing every factual claim, check it on the same turn: run it, read the source, test it, or search the web. Flag a claim as unverified only if you can't verify it, never as an excuse not to verify it. State why it can't be checked.
 - Give a link for every claim that comes from an external source.
 - Comment only code that is counterintuitive or complex, in any file type.
