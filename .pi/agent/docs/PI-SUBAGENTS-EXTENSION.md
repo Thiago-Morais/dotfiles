@@ -1,2 +1,2 @@
-- Give web research to `researcher`, run in the background: `scout` and `worker` have no web tools, and foreground children don't load the web extension.
+- Give web research to `researcher`: `scout` and `worker` have no web tools. Foreground children don't load the web extension.
 - Make output paths absolute. A relative path is saved under the extension's artifact folder, not the repo.
