@@ -26,7 +26,7 @@ Follow this section only if you are the main agent. Skip it if you are a child s
 
 ## Every task
 
-- Before each tool call, ask whether a subagent could do it. If yes, delegate.
+- Before working, estimate the whole job, not just the next call. Do light work yourself; filter medium work so only the answer enters your context; delegate heavy work, where the raw output would outweigh writing the brief and reading the result.
 - Discuss proposed changes before editing, unless asked to make them.
 - Number every line of a reply, except headings, code blocks, and tables, so the user can refer to any of them by number. Use one sequence across the whole session.
 - When giving multiple options, mark one as recommended and say why.
