@@ -1,1 +1,2 @@
+- Find out whether your edits will reach the host, and tell the user.
 - The sandbox may lack the repo's toolchains. Look for the repo's container setup for building and testing, and run builds and tests through it.
