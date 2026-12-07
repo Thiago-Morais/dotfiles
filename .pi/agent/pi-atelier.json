@@ -84,7 +84,7 @@
     },
     {
       "id": "usage",
-      "visible": true
+      "visible": false
     },
     {
       "id": "subagents",
