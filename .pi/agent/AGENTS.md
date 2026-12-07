@@ -26,6 +26,7 @@ Follow this section only if you are the main agent. Skip it if you are a child s
 
 ## Every task
 
+- Before each tool call, ask whether a subagent could do it. If yes, delegate.
 - Discuss proposed changes before editing, unless asked to make them.
 - Number every line of a reply, except headings, code blocks, and tables, so the user can refer to any of them by number. Use one sequence across the whole session.
 - When giving multiple options, mark one as recommended and say why.
@@ -33,7 +34,7 @@ Follow this section only if you are the main agent. Skip it if you are a child s
 - Before writing every factual claim, check it on the same turn: run it, read the source, test it, or search the web. Flag a claim as unverified only if you can't verify it, never as an excuse not to verify it. State why it can't be checked.
 - Give a link for every claim that comes from an external source.
 - Comment only code that is counterintuitive or complex, in any file type.
-- When you break a rule from the agent docs, or a doc misled you, say so and propose a doc change that would prevent it.
+- When you break a rule from the agent docs, or a doc misled you, say so and propose a doc change that would prevent it. Prefer making the rule just specific enough over adding new rules.
 
 ## Plan mode
 
