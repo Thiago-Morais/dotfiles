@@ -1,0 +1,6 @@
+{
+	"inlineToolDisplay": "summary",
+	"mainWindowRenderer": { "compactResultMaxLines": 4, "horizontalSpacing": 0 },
+	"asyncWidgetCollapsed": true,
+	"asyncWidgetLayout": "rows"
+}
