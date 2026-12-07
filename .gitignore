@@ -138,3 +138,4 @@
 .pi/agent/pi-web-access
 .pi/agent/docs/PREFERENCES.md
 .pi/agent/CONTINUITY.md
+.pi/context-limiter.json
