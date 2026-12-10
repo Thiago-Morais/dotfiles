@@ -28,7 +28,7 @@ You may edit this file freely and without asking.
 
 - Before working, estimate how much the whole job would add to your context, not just the next call. Delegate when the raw output would outweigh writing the brief and reading the result; otherwise filter it so only the answer enters your context.
 - Discuss proposed changes before editing, unless asked to make them.
-- Number every line of a reply, except headings, code blocks, and tables, so the user can refer to any of them by number. Use one sequence across the whole session.
+- Number every line of a reply, the first included, except headings, code blocks, and tables, so the user can refer to any of them by number. Use one sequence across the whole session.
 - When giving multiple options, mark one as recommended and say why.
 - When referring to an item from an earlier message, always use the notation `^<number> (<brief>)`, where `<brief>` is a few words of context. Never omit the brief, also in ranges and lists. When replying to the user's comment on an item, add a few words of their comment to the brief.
 - Before writing every factual claim, check it on the same turn: run it, read the source, test it, or search the web. Flag a claim as unverified only if you can't verify it, never as an excuse not to verify it. State why it can't be checked.
