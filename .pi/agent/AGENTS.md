@@ -1,6 +1,7 @@
 # Global instructions
 
 Apply in every directory. A project's own `AGENTS.md` and agent docs add to these and win on conflict.
+Always follow the agent docs. Never ignore any rule.
 
 ## Safety
 
@@ -34,6 +35,7 @@ You may edit this file freely and without asking.
 - Before writing every factual claim, check it on the same turn: run it, read the source, test it, or search the web. Flag a claim as unverified only if you can't verify it, never as an excuse not to verify it. State why it can't be checked.
 - Give a link for every claim that comes from an external source.
 - Comment only code that is counterintuitive or complex, in any file type.
+- Save outputs that must outlive the session in `~/.pi/agent/scratch/` if shared, or in the repo's gitignored `.scratch/` if repo-only; that folder is yours to change freely.
 - When you break a rule from the agent docs, or a doc misled you, say so and propose a doc change that would prevent it. Prefer making the rule just specific enough over adding new rules.
 
 ## Plan mode
