@@ -1,2 +1,6 @@
-- Find out whether your edits will reach the host, and tell the user.
+- Find out whether your edits will reach the host.
+- The global sandbox environment file is read-only.
+- Tools that should persist go in the sandbox kit's install setup.
 - The sandbox may lack the repo's toolchains. Look for the repo's container setup for building and testing, and run builds and tests through it.
+- Mount the repo's scratch folder into containers you start, at the same path, so what they write outlives the sandbox.
+- When a guard blocks an action, give the user its command in that line.
