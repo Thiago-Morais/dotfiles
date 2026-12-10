@@ -1,2 +1,4 @@
 - ADRs stand on their own: link only to other ADRs or to external sources, never to other local files. Local files change or go away, and the links rot.
+- Write ADRs for a future programmer asking "why does the project do this?": Context starts from the problem and defines terms; Decision opens with "In short", then one labelled paragraph per choice; option headings are plain questions.
+- ADRs record decisions, not future plans: don't say when or how a deferred choice will be made.
 - An ADR's Decision section holds only choices the user approved. Suggestions from other agents or reviews go to the user before they enter an ADR.
