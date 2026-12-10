@@ -11,18 +11,18 @@ Stop and ask in chat before:
 - dropping, resetting or migrating a database.
 - installing, removing or upgrading tools outside `/tmp/`.
 
+## Main agent only
+
+Follow this section only if you are the main agent. Skip it if you are a child subagent, or if `echo "$PI_SUBAGENT_CHILD"` prints `1`.  
+
+- On the user's first message, follow [STARTUP.md](docs/STARTUP.md) to the end before anything else.
+- If the repo's agent docs have a continuity file (usually gitignored), it passes state between agents. Before stopping, rewrite it following [CONTINUITY-FORMAT.md](docs/CONTINUITY-FORMAT.md).
+
 ## Local preferences
 
 [PREFERENCES.md](docs/PREFERENCES.md) holds the user's general preferences. Read it before starting.  
 When you notice a lasting general preference of the user's that isn't written yet, add it there without asking. This matters most for preferences about how you behave.  
 You may edit this file freely and without asking.  
-
-## Main agent only
-
-Follow this section only if you are the main agent. Skip it if you are a child subagent, or if `echo "$PI_SUBAGENT_CHILD"` prints `1`.  
-
-- On the user's first message, follow [STARTUP.md](docs/STARTUP.md).
-- If the repo's agent docs have a continuity file (usually gitignored), it passes state between agents. Before stopping, rewrite it following [CONTINUITY-FORMAT.md](docs/CONTINUITY-FORMAT.md).
 
 ## Every task
 

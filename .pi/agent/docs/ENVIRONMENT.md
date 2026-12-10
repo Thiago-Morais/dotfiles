@@ -1,3 +1,3 @@
 - Check the environment variables.
-  - If one gives a sandbox name, read [SANDBOX.md](SANDBOX.md).
-  - If any Pi variable is set, read [PI.md](PI.md).
+  - If one gives a sandbox name, read [SANDBOX.md](SANDBOX.md) now.
+  - If any Pi variable is set, read [PI.md](PI.md) now.
