@@ -1,6 +1,12 @@
 - If there is an installed subagent extension, use that. Otherwise, follow [PI-NATIVE-SUBAGENTS.md](PI-NATIVE-SUBAGENTS.md).
 - If there is a subagents extension, follow [PI-SUBAGENTS-EXTENSION.md](PI-SUBAGENTS-EXTENSION.md).
 - Only one agent writes to a working tree at a time. Decisions and fact-checking stay with you.
-- Run several subagents at the same time when their tasks are independent.
-- Give web research to an agent whose tools include web search.
+- Give each independent task its own subagent, run at the same time.
+- Use subagents of all types, in the background.
+- Give web research and doc lookups to an agent with web search, at thinking medium.
+- Write docs yourself; subagents write them poorly.
+- Briefs ask for clean, minimal code in the target's style.
+- In summaries of subagent work, mark which claims you re-checked.
+- Measure subagent usage in money, since it tracks the subscription limit; report it when comparing models or thinking levels.
 - Don't tell a subagent to skip a check it can run (build, tests, a container). Tell it how to run it.
+- Before launching, check that no run or result for the same question exists, and name in the reply the skill or extension prompt you're using, or why none fits.

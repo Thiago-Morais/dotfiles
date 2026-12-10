@@ -1,7 +1,8 @@
 - Pi runs tools without asking for approval. The only checks before an action runs are the Safety rules in `AGENTS.md` and the sandbox's read-only mounts.
 - After a change that needs a Pi reload, end the reply by asking the user to reload.
 - Before proposing a custom Pi extension, search the package registries for existing ones. Vet candidates by their code.
-- Ask for the smallest thing that answers your question. Read more only if that falls short.
+- Ask for the smallest thing that answers your question, including from tools. Read more only if that falls short.
+- Prefer tools that recover context cheaply.
 
 ## Delegation
 

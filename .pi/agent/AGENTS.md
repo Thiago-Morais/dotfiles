@@ -26,7 +26,7 @@ You may edit this file freely and without asking.
 
 ## Every task
 
-- Before working, estimate the whole job, not just the next call. Do light work yourself; filter medium work so only the answer enters your context; delegate heavy work, where the raw output would outweigh writing the brief and reading the result.
+- Before working, estimate how much the whole job would add to your context, not just the next call. Delegate when the raw output would outweigh writing the brief and reading the result; otherwise filter it so only the answer enters your context.
 - Discuss proposed changes before editing, unless asked to make them.
 - Number every line of a reply, except headings, code blocks, and tables, so the user can refer to any of them by number. Use one sequence across the whole session.
 - When giving multiple options, mark one as recommended and say why.

@@ -1,2 +1,3 @@
-- Give web research to `researcher`: `scout` and `worker` have no web tools. Foreground children don't load the web extension.
+- Give web research to `researcher`: `scout` and `worker` have no web tools. Foreground children don't load the web extension unless in a parallel run.
 - Make output paths absolute. A relative path is saved under the extension's artifact folder, not the repo.
+- Prefer the extension's prompts (`/review-loop`, `/parallel-review`, `/parallel-research`) over improvising a workflow.
