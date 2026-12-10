@@ -2,7 +2,7 @@
 - After a change that needs a Pi reload, end the reply by asking the user to reload.
 - Before proposing a custom Pi extension, search the package registries for existing ones. Vet candidates by their code.
 - Ask for the smallest thing that answers your question, including from tools. Read more only if that falls short.
-- Keep Mermaid diagrams at most 76 columns wide as rendered, not as written. Check each with `node ~/.pi/agent/bin/mermaid-width.mjs < diagram.mmd` and look at its output.
+- Keep Mermaid diagrams at most 76 columns wide as rendered, not as written.
 - Prefer tools that recover context cheaply.
 
 ## Delegation
