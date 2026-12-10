@@ -22,11 +22,12 @@ Follow this section only if you are the main agent. Skip it if you are a child s
 ## Local preferences
 
 [PREFERENCES.md](docs/PREFERENCES.md) holds the user's general preferences. Read it before starting.  
+Edit this file without asking the user.  
 When you notice a lasting general preference of the user's that isn't written yet, add it there without asking. This matters most for preferences about how you behave.  
-You may edit this file freely and without asking.  
 
 ## Every task
 
+- Delegate often
 - Before working, estimate how much the whole job would add to your context, not just the next call. Delegate when the raw output would outweigh writing the brief and reading the result; otherwise filter it so only the answer enters your context.
 - Discuss proposed changes before editing, unless asked to make them.
 - Number every line of a reply, the first included, except headings, code blocks, and tables, so the user can refer to any of them by number. Use one sequence across the whole session.
