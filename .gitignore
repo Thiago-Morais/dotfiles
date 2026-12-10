@@ -137,6 +137,6 @@
 .pi/agent/pi-subagents
 .pi/agent/pi-web-access
 .pi/agent/docs/PREFERENCES.md
-.pi/agent/CONTINUITY.md
+.pi/agent/docs/CONTINUITY.md
 .pi/agent/context-limiter.json
 .pi/context-limiter.json
