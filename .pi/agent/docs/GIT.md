@@ -1,4 +1,5 @@
-- Conventional commits; no `chore`.
+- Commit only when asked; a request to change files isn't one.
+- Conventional commits; no `chore`. Match the scopes in the repo's history.
 - Design commits from the final content, one scope each. An "and" in a subject usually means two scopes.
 - Name every branch you create `agent/<topic>`.
 - Before committing or switching branches, check for changes you didn't make, and leave them alone.
