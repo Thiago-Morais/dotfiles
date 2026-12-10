@@ -3,7 +3,7 @@
 - Only one agent writes to a working tree at a time. Decisions and fact-checking stay with you.
 - Give each independent task its own subagent, run at the same time.
 - Use subagents of all types, in the background.
-- Give web research and doc lookups to an agent with web search, at thinking medium.
+- Give web research and doc lookups to an agent with web search.
 - Write docs yourself; subagents write them poorly.
 - Briefs ask for clean, minimal code in the target's style.
 - In summaries of subagent work, mark which claims you re-checked.
