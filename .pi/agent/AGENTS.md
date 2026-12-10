@@ -49,5 +49,6 @@ You may edit this file freely and without asking.
 - [GIT.md](docs/GIT.md): before anything involving git
 - [MARKDOWN.md](docs/MARKDOWN.md): before editing any Markdown file
 - [POST-COMPACT.md](docs/POST-COMPACT.md): right after the conversation was compacted
+- [REPO-AGENT-DOCS.md](docs/REPO-AGENT-DOCS.md): when a repo has no agent docs of its own
 - [PI-SUBAGENTS.md](docs/PI-SUBAGENTS.md): before delegating to a subagent
 - [SANDBOX-GIT.md](docs/SANDBOX-GIT.md): before anything involving git inside the sandbox
